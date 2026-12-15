@@ -53,11 +53,10 @@ Here are a few strategies that you can employ in order to test the integration
 - You can confirm that a file is being sent to the correct location and in the desired format every night at around 2am ET. Then you can use this file to test your automations.
 
 ## Authenticating Requests
-For security reasons, you may want to limit requests to your endpoint to those coming from our platform. In order to authenticate incoming requests, you can allow access only to the ones coming from our IP addresses. All other requests should be blocked / ignored.
-- 44.214.229.234
-- 44.215.13.175
-- 34.230.114.128
+For security reasons, you may want to limit requests to your endpoint to those coming from our platform. In order to authenticate incoming requests, you can allow access only to the ones coming from our IP address. All other requests should be blocked / ignored.
 - 54.243.7.71
+
+Note: This address is used for SFTP deliveries only. Webhook notifications are sent from a different set of IP addresses (see [Webhooks](./webhooks#ip-allowlisting)).
 
 ## Event Details
 

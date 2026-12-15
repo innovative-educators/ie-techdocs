@@ -96,10 +96,11 @@ app.post('/webhooks', express.raw({ type: 'application/json' }), (req, res) => {
 ### IP Allowlisting
 
 You can also restrict incoming requests to those originating from our IP addresses and block or ignore all others:
-- **54.243.7.71**
 - **44.214.229.234**
 - **44.215.13.175**
 - **34.230.114.128**
+
+These are static IP addresses and do not rotate. Make sure all three are allowlisted, as webhook requests may originate from any of them.
 
 ## Event Details
 
