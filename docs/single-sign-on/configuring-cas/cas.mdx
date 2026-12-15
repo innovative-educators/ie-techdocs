@@ -5,6 +5,7 @@ sidebar_position: 7
 import ImplementationOverview from './_implementation-overview.md'
 import BuildingALoginUrl from './_building-a-login-url.md'
 import ExternalCustomerId from '../_external-customer-id.md'
+import Link from '@docusaurus/Link'
 import AccountRedirectUrls from '../_redirect-urls.md'
 
 # Configuring CAS (2.0 / 3.0)
@@ -37,7 +38,7 @@ Please provide your IE representative the following, so they can configure your 
     If you have access to your SSO settings (uncommon), add this URL to the field labeled CAS Server Validate URL. You can find your SSO settings under Settings > Integrations > SSO or here: `https://`[`<product-domain>`](/definition-of-terms#product-domain)`/learn/manager/sso-settings`
     ::: */}
 
-2. `Account Redirect URLs` With SSO enabled for your client, learners will have no need for the Login, Register or Account pages on the SP side. These pages should be redirected to relevant pages on the IdP side. Please provide the following types of redirect URLs to your IE representative to configure.
+2. <Link id="redirect-urls" />`Account Redirect URLs` With SSO enabled for your client, learners will have no need for the Login, Register or Account pages on the SP side. These pages should be redirected to relevant pages on the IdP side. Please provide the following types of redirect URLs to your IE representative to configure.
 
   <AccountRedirectUrls />
 

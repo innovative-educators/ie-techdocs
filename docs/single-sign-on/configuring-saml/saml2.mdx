@@ -5,6 +5,7 @@ sidebar_position: 1
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import ExternalCustomerId from '../_external-customer-id.md'
+import Link from '@docusaurus/Link'
 import AccountRedirectUrls from '../_redirect-urls.md'
 import ImplementationOverview from './_implementation-overview.md'
 
@@ -47,7 +48,7 @@ Please provide your IE representative the following, so they can configure your 
   If you have access to your instance settings (not common), options are configurable under the SAML 2.0 section under Single Sign-on.
   ::: */}
 
-2. `Account Redirect URLs` With SSO enabled for your client, learners will have no need for the Login, Register or Account pages on the SP side. These pages should be redirected to relevant pages on the IdP side. Please provide the following types of redirect URLs to your IE representative to configure.
+2. <Link id="redirect-urls" />`Account Redirect URLs` With SSO enabled for your client, learners will have no need for the Login, Register or Account pages on the SP side. These pages should be redirected to relevant pages on the IdP side. Please provide the following types of redirect URLs to your IE representative to configure.
 
   <AccountRedirectUrls />
 

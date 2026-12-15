@@ -11,7 +11,7 @@ pagination_next: null
 - **Service Provider (SP)** - A system that provides a service which requires authentication and/or authorization. In this case, TI is the Service Provider.
 
 ### JWT SSO
-- **JWT (JSON Web Token)** - More information on JWT, including libraries in variety of languages, can be found at [http://jwt.io/](http://www.google.com/url?q=http%3A%2F%2Fjwt.io%2F&sa=D&sntz=1&usg=AOvVaw1choA5laEfIGH_TKF-Ag10)
+- **JWT (JSON Web Token)** - More information on JWT, including libraries in variety of languages, can be found at [http://jwt.io/](https://jwt.io/)
 
 ### SAML SSO
 - **Metadata** - A standards-based XML document that describes a SAML-enabled system. Metadata is typically provided for both SPs and IdPs. TI provides metadata for your instance in the administration interface. The TI SP metadata can be imported directly by your provider if supported, or individual components can be entered manually.
