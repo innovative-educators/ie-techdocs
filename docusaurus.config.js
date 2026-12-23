@@ -20,7 +20,7 @@ const config = {
   favicon: 'img/favicon.ico',
   trailingSlash: false,
   plugins: [
-    'plugin-image-zoom'
+    'docusaurus-plugin-image-zoom'
   ],
 
   // GitHub pages deployment config.
@@ -60,6 +60,9 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
+      zoom: {
+        selector: '.markdown img',
+      },
       navbar: {
         logo: {
           alt: 'IE Docs Logo',
